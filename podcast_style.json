@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY CZECH",
+ "language": "Czech",
+ "native_label": "ČEŠTINA",
+ "level": "A2",
+ "speaking": "mluví",
+ "listening": "poslouchá",
+ "host1": "PAVEL",
+ "host2": "EVA",
+ "site": "velocityczech.com",
+ "accent": [
+  125,
+  211,
+  252
+ ],
+ "accent2": [
+  59,
+  110,
+  230
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "cs"
+}
